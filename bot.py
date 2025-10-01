@@ -296,7 +296,7 @@ def main() -> None:
     """تابع اصلی برای اجرای ربات"""
     try:
         # ساخت اپلیکیشن
-        application = Application.builder().token(TLEGRAM_TOKEN).build()
+        application = Application.builder().token(TELEGRAM_TOKEN).build()
         
         # افزودن هندلرها
         application.add_handler(CommandHandler("start", start))
